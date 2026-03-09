@@ -797,11 +797,15 @@ MÓVILES
     .courses-grid .card-body {
         padding: 10px !important;
     }
-
+    
+    .courses-header {
+        margin: 30px 0 10px 0 !important;
+    }
     * {
         max-width: 100% !important;
         box-sizing: border-box !important;
     }
+
 
     .contacto-section,
     .container,
